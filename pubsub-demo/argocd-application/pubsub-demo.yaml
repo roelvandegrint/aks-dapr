@@ -8,10 +8,10 @@ spec:
   destination:
     namespace: pubsub-demo
     server: https://kubernetes.default.svc
+  
   source:
-    repoURL: https://dapr.github.io/helm-charts/
-    path: ''
-    targetRevision: 1.16.4
-    chart: dapr
-  sources: []
+    repoURL: https://github.com/roelvandegrint/aks-dapr
+    path: pubsub-demo
+    targetRevision: HEAD
+    
   project: default
